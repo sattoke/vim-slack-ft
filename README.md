@@ -1,3 +1,5 @@
+このプラグインは [sattoke/vim-markdown](https://github.com/sattoke/vim-markdown) に統合しました。
+
 # vim-slack-ft
 
 Slack の「マークアップでメッセージを書式設定する」モード向け Vim ファイルタイププラグイン。
